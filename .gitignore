@@ -1,0 +1,18 @@
+# Device identities: never commit these
+*.pem
+*.crt
+*.key
+*.ppk
+*.pfx
+aws_certs/
+certs/
+
+# Local copies with your endpoint or account ID filled in
+*.local.py
+*.local.json
+.env
+
+__pycache__/
+*.pyc
+.venv/
+venv/
